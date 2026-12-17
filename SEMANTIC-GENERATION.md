@@ -19,3 +19,12 @@ Binary core: separate typed yes/no predicates from language rendering. A validit
 Target: personal Linux CPU/GPU, validate available RAM and VRAM first. No remote hardware run or training yet.
 
 Canonical related specification: https://github.com/denis-linux/AGI/blob/main/SEMANTIC-INTELLIGENCE.md
+
+## Hierarchical generation workflow benchmark
+Use the existing local llama-server (OpenAI-compatible endpoint). Run:
+```bash
+python3 experiments/semantic_workflows.py --model YOUR_LOADED_MODEL --repeats 3 --output semantic_workflows.jsonl
+```
+Direct token generation versus keyword, sentence, block and document-plan then rendering. The same model still predicts tokens in every arm; this isolates orchestration, not native concept prediction. All calls and prompt/completion tokens are counted when reported by server; missing usage is null. Use the same model, hardware, context configuration, sampling and output requirements. Warm-up excluded, rotate order, record raw outputs and finish reasons. Review anonymized outputs against frozen task rubrics (four required facts, factual errors, consistency, readability and length); compare speed only among acceptable results. Record hardware resource measurements separately. The script does not automatically establish factual quality or measure power/RAM. File creation is exclusive to avoid overwriting prior results.
+
+Native follow-up: [SONAR-LLM](https://arxiv.org/abs/2508.05305), [Apple PLANNER](https://machinelearning.apple.com/research/planner), [Meta LCM](https://arxiv.org/abs/2412.08821). Check existing implementations, weights, licenses and memory requirements before writing a new predictor. Compare encoder + concept prediction + decoder end-to-end, including novel held-out tasks. No remote run yet.
