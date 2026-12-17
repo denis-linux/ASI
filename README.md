@@ -29,3 +29,6 @@ Mandatory project workflow: find existing results, architectures, algorithms and
 
 ## Decision intelligence core
 [Decision Core (DIC/1)](DECISION-CORE.md): binary predicate interface, selective prediction, independent verification, algorithmic curriculum, bounded error-driven training and regression tests. Research specification; no model training or benchmark yet.
+
+## Random intelligence optimization
+[RIO/1 — Random Intelligence Optimization](RANDOM-INTELLIGENCE.md): bypass unnecessary model calls, test random/fixed/skip internal replacements, and benchmark decision quality against computation cost. Research specification, not measured acceleration.
