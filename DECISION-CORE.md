@@ -22,3 +22,6 @@ Train with independently checkable predicates from logic/SAT, arithmetic, algori
 6. Hardware: begin on available personal Linux CPU/GPU, verify live resources; tiny models/classifiers before expensive training. Use existing runtime and compare total end-to-end costs. QLoRA is a candidate only if supported by model/backend/memory; do not assume quantized inference file is trainable.
 
 Next milestone: a reproducible binary decision task suite with independent oracle and zero observed critical errors at nontrivial coverage under specified test conditions. Then test transfer. No ASI claim.
+
+## Optional low-cost decision routing
+See [RIO/1](RANDOM-INTELLIGENCE.md) for random tie-breaking, exact algorithm bypass, internal ablations and Decision Benchmark. The validity bit, independent verification and authorization contract remain mandatory; random guessing must not authorize unknown actions.
