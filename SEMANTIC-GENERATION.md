@@ -1,0 +1,21 @@
+# Semantic generation experiment (HSI extension)
+
+Goal: compare next-token, word, sentence, semantic-block and document-level prediction. A whole article is not necessarily one indivisible meaning: preserve separate facts, dependencies, qualifiers and contradictions.
+
+## Ready-made research
+- Meta Large Concept Models (2024): https://github.com/facebookresearch/large_concept_model — sentence embeddings and next-concept prediction with a separate decoder.
+- Block Diffusion (ICLR 2025): https://m-arriola.com/bd3lms/ — parallel token sampling within blocks; not identical to semantic prediction.
+- Sequential Diffusion Language Models: https://arxiv.org/abs/2509.24007 — adaptive generation length; inspect implementation and resource needs before adoption.
+
+## Experiment stages
+1. Run `python3 experiments/semantic_units.py` on CPU. This is a fixed dictionary demonstration, not learned prediction. Count selection units and lookup/render time for identical text. Dictionary preparation is excluded and explicitly reported.
+2. Use existing local llama.cpp model as token baseline; measure input/output tokens, full prefill/decode, time, RAM/VRAM, energy and correctness.
+3. Compare retrieval of known words, sentences, blocks and documents; include retrieval, dictionary storage, misses, adaptation and rendering. Hold out entire task families; distinguish known content from novel combinations. Use independent factual and constraint tests.
+4. Evaluate ready LCM sentence prediction and decoder on supported hardware; do not assume weights fit. Compare matched quality and total compute. For larger concept units investigate hierarchical representations and variable-size blocks, with frozen tests and smaller trainable predictors if necessary.
+5. For unseen content, compare concept planning plus text decoder against ordinary generation. Measure encoder, predictor, decoder, correction and communication separately. No claim that selecting one article ID generates a new article, or that fewer conceptual steps implies proportionate speedup.
+
+Binary core: separate typed yes/no predicates from language rendering. A validity flag handles unknown; multiple decisions, context and external state carry complex meaning. Never equate binary output with binary weights or internal reasoning cost.
+
+Target: personal Linux CPU/GPU, validate available RAM and VRAM first. No remote hardware run or training yet.
+
+Canonical related specification: https://github.com/denis-linux/AGI/blob/main/SEMANTIC-INTELLIGENCE.md
