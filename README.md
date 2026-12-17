@@ -23,3 +23,6 @@ The first script compares known dictionary units, not neural prediction. Full ne
 
 ## Search before creation
 Mandatory project workflow: find existing results, architectures, algorithms and implementations matching requirements before writing new code. Reuse or adapt suitable work; implement only verified gaps. [AI methodology](https://github.com/denis-linux/methodology/blob/main/reuse-first-research.md).
+
+## Local model benchmark
+[Hierarchical generation workflow benchmark](experiments/semantic_workflows.py): compare direct generation with keyword, sentence, block and document planning plus rendering. See [protocol](SEMANTIC-GENERATION.md). Not native concept prediction; execution pending.
