@@ -1,1 +1,22 @@
-# ASI
+# ASI — Artificial Superintelligence research
+
+Research goal: improve measurable intellectual capabilities, not verbosity. This is a research proposal, not demonstrated AGI or ASI.
+
+## Current experiment: meaning before words
+
+```mermaid
+flowchart TD
+ A[Human request] --> B[Meaning encoder]
+ B --> C[Concept prediction and decision core]
+ C --> D[Sentence / block / document representation]
+ D --> E[Language renderer or verified tool]
+ E --> F[Independent evaluation]
+```
+
+[Semantic generation experiment](SEMANTIC-GENERATION.md) · [CPU demonstration](experiments/semantic_units.py) · [Existing capability and methodology map](https://github.com/denis-linux/AGI/blob/main/ASI-RESEARCH.md)
+
+```bash
+python3 experiments/semantic_units.py
+```
+
+The first script compares known dictionary units, not neural prediction. Full neural benchmarks and training remain pending. A binary decision interface is a separate research hypothesis; it does not eliminate internal computation.
