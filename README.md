@@ -26,3 +26,6 @@ Mandatory project workflow: find existing results, architectures, algorithms and
 
 ## Local model benchmark
 [Hierarchical generation workflow benchmark](experiments/semantic_workflows.py): compare direct generation with keyword, sentence, block and document planning plus rendering. See [protocol](SEMANTIC-GENERATION.md). Not native concept prediction; execution pending.
+
+## Decision intelligence core
+[Decision Core (DIC/1)](DECISION-CORE.md): binary predicate interface, selective prediction, independent verification, algorithmic curriculum, bounded error-driven training and regression tests. Research specification; no model training or benchmark yet.
