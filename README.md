@@ -20,3 +20,6 @@ python3 experiments/semantic_units.py
 ```
 
 The first script compares known dictionary units, not neural prediction. Full neural benchmarks and training remain pending. A binary decision interface is a separate research hypothesis; it does not eliminate internal computation.
+
+## Search before creation
+Mandatory project workflow: find existing results, architectures, algorithms and implementations matching requirements before writing new code. Reuse or adapt suitable work; implement only verified gaps. [AI methodology](https://github.com/denis-linux/methodology/blob/main/reuse-first-research.md).
