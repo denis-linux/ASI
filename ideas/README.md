@@ -7,3 +7,5 @@
 - [RDI: интеллект, адаптирующийся под результат](result-driven-intelligence.md)
 
 - [Исправление ошибочных представлений и обучение с зерна](adaptive-belief-revision.md)
+
+- [ETU/1 — опыт, смысл и практическое применение](experience-to-utility.md)
