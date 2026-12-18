@@ -32,3 +32,6 @@ Mandatory project workflow: find existing results, architectures, algorithms and
 
 ## Random intelligence optimization
 [RIO/1 — Random Intelligence Optimization](RANDOM-INTELLIGENCE.md): bypass unnecessary model calls, test random/fixed/skip internal replacements, and benchmark decision quality against computation cost. Research specification, not measured acceleration.
+
+## Ideas incubator / Инкубатор идей
+[Ideas](ideas/README.md) — hypotheses about improving intelligence, separate from validated results and architecture. Promote only after independent tests.
