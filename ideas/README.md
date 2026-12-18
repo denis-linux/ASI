@@ -4,3 +4,4 @@
 
 - [EES: синтез опыта исследователей](expert-experience-synthesis.md)
 - [Минимально достаточный интеллект и разреживание](minimum-sufficient-intelligence.md)
+- [RDI: интеллект, адаптирующийся под результат](result-driven-intelligence.md)
