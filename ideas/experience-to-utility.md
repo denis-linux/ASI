@@ -1,0 +1,5 @@
+# ETU/1 — Intelligence as useful transfer of experience
+2026-12-18 · candidate, untested.
+Goal: improve verified task success rather than recall or verbosity alone. Separate retrieval, working memory, result extraction, abstraction, analogy, planning and execution. Hypothesis: training on outcome-first questions, invariant extraction, unfamiliar interfaces and cross-domain tasks improves generalization under matched compute. Compare recall-only, direct reasoning, retrieval, and structured experience-to-utility pipelines. Include counterexamples, independent verifiers, held-out task families and memory-budget ablations. Measure each capability separately; route to the best verified specialist, not the largest model. Do not equate experience volume with intelligence or infer human diagnoses from this engineering model.
+Canonical architecture and experiment: https://github.com/denis-linux/AGI/blob/main/EXPERIENCE-TO-UTILITY.md
+Reuse existing EPE/AID/HSI; no new model required. No training or benchmark performed.
